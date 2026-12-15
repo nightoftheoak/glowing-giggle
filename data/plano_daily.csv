@@ -17141,10 +17141,11 @@ date,high_f,low_f,mean_f,status,source
 2026-12-04,75,51,63.0,final,KDFW
 2026-12-05,83,58,70.5,final,KDFW
 2026-12-06,74,50,62.0,final,KDFW
-2026-12-07,55,42,48.5,provisional,KDFW
+2026-12-07,55,42,48.5,final,KDFW
 2026-12-08,60,34,47.0,provisional,KDFW
 2026-12-09,65,41,53.0,provisional,KDFW
 2026-12-10,63,43,53.0,provisional,KDFW
 2026-12-11,72,40,56.0,provisional,KDFW
 2026-12-12,76,51,63.5,provisional,KDFW
 2026-12-13,52,40,46.0,provisional,KDFW
+2026-12-14,51,38,44.5,provisional,KDFW
