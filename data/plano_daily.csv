@@ -17148,10 +17148,11 @@ date,high_f,low_f,mean_f,status,source
 2026-12-11,72,40,56.0,final,KDFW
 2026-12-12,76,51,63.5,final,KDFW
 2026-12-13,52,40,46.0,final,KDFW
-2026-12-14,51,38,44.5,provisional,KDFW
+2026-12-14,51,38,44.5,final,KDFW
 2026-12-15,58,31,44.5,provisional,KDFW
 2026-12-16,67,39,53.0,provisional,KDFW
 2026-12-17,57,39,48.0,provisional,KDFW
 2026-12-18,61,35,48.0,provisional,KDFW
 2026-12-19,62,32,47.0,provisional,KDFW
 2026-12-20,68,37,52.5,provisional,KDFW
+2026-12-21,72,57,64.5,provisional,KDFW
